@@ -72,7 +72,7 @@ Fields: `model` (descriptive model string), `factor` (enrollee/factor type strin
 
 ## Learn more
 
-For background on the methodology, see how a [RAF score is calculated](https://www.rafscorecalculator.com/what-is-raf-score?utm_source=github&utm_medium=referral&utm_campaign=rsc-lb-2026&utm_content=p01) on the RAF Score Calculator site.
+For background on the methodology, see [how a RAF score is calculated](https://www.rafscorecalculator.com/what-is-raf-score?utm_source=github&utm_medium=referral&utm_campaign=rsc-lb-2026&utm_content=p01) on the RAF Score Calculator site.
 
 ---
 
